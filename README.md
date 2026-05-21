@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js 学習プロジェクト
 
-## Getting Started
+Next.js をゼロから学ぶ過程を記録するリポジトリです。
 
-First, run the development server:
+## 📌 目的
+
+Next.js の基礎から応用まで、実装を通じて学習を進めていきます。
+
+## 🛠️ 技術スタック
+
+- **Next.js** - React フレームワーク
+- **TypeScript** - 型安全な JavaScript
+- **Tailwind CSS** - ユーティリティ CSS
+- **Node.js** - v18 以上推奨
+
+## 📁 プロジェクト構成
+```
+app/
+├── page.tsx          # ホームページ
+└── components/       # 再利用可能なコンポーネント
+└── CounterButton.tsx  # カウンター機能
+```
+
+## 🚀 セットアップ方法
+
+### 1. リポジトリをクローン
+
+```bash
+git clone https://github.com/your-username/next-learning.git
+cd next-learning
+```
+
+### 2. 依存ライブラリをインストール
+
+```bash
+npm install
+```
+
+### 3. 開発サーバーを起動
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ブラウザで [http://localhost:3000](http://localhost:3000) を開きます。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📚 学習内容
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- [x] Next.js プロジェクト初期化
+- [x] App Router の基本
+- [x] React Hooks (useState)
+- [x] コンポーネント分割
+- [ ] ページルーティング
+- [ ] API Routes
+- [ ] データベース連携
+- [ ] デプロイ
 
-## Learn More
+## 📝 メモ
 
-To learn more about Next.js, take a look at the following resources:
+学習中に気づいたことや実装パターンはここに記録します。
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📄 ライセンス
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+MIT
 
-## Deploy on Vercel
+## 👨‍💻  作成者
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+hisao5232
