@@ -4,10 +4,13 @@ import { useState } from "react";
 import CounterButton from "./components/CounterButton";
 import TextInput from "./components/TextInput";
 import Button from "./components/Button";
+import Modal from "./components/Modal";
 
 export default function Home() {
   const [message, setMessage] = useState("");
-  
+  // モーダルの開閉状態を管理
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
   return (
     <main className="p-8">
       <h1 className="text-4xl font-bold mb-6">
@@ -37,16 +40,6 @@ export default function Home() {
             onClick={() => setMessage("青いボタンが押されました")}
             color="blue"
           />
-          <Button
-            label="緑のボタン"
-            onClick={() => setMessage("緑のボタンが押されました")}
-            color="green"
-          />
-          <Button
-            label="赤いボタン"
-            onClick={() => setMessage("赤いボタンが押されました")}
-            color="red"
-          />
         </div>
 
         {/* サイズ違いのボタン */}
@@ -56,16 +49,6 @@ export default function Home() {
             onClick={() => setMessage("小さいボタンが押されました")}
             size="small"
           />
-          <Button
-            label="中サイズボタン"
-            onClick={() => setMessage("中サイズボタンが押されました")}
-            size="medium"
-          />
-          <Button
-            label="大きいボタン"
-            onClick={() => setMessage("大きいボタンが押されました")}
-            size="large"
-          />
         </div>
 
         {/* メッセージ表示 */}
@@ -74,6 +57,27 @@ export default function Home() {
             {message}
           </p>
         )}
+      </section>
+
+      {/* モーダルセクション */}
+      <section>
+        <h2 className="text-2xl font-semibold mb-4">モーダル</h2>
+        <Button
+          label="モーダルを開く"
+          onClick={() => setIsModalOpen(true)}
+          color="blue"
+          size="medium"
+        />
+
+        {/* モーダルコンポーネント */}
+        <Modal
+          isOpen={isModalOpen}
+          title="確認ダイアログ"
+          onClose={() => setIsModalOpen(false)}
+        >
+          <p>このモーダルは state で開閉制御されています。</p>
+          <p className="mt-2">背景や「×」ボタン、「閉じる」ボタンで閉じられます。</p>
+        </Modal>
       </section>
 
     </main>
